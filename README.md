@@ -1,3 +1,1 @@
-# Посмотри в окно
-
-https://github.com/NazarVolkov/posmotri-v-okno-ad
+https://github.com/Veronika-Kirnos/posmotri-v-okno-ad
